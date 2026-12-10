@@ -2,7 +2,7 @@
 
 **An AI shop assistant that answers customer questions from your own documents and takes payment — Stripe card or M-Pesa — without ever leaving the chat window.**
 
-🔗 **Live demo:** [paysense-seven.vercel.app](https://paysense-seven.vercel.app/) · Demo shop: **TechNairobi Electronics** (Nairobi, Kenya)
+🔗 **Live demo:** [paysense-seven.vercel.app](https://paysense-seven.vercel.app/) · Demo shop: **TechNairobi Electronics** (Nairobi, Kenya) · **License:** [MIT](LICENSE)
 
 ---
 
@@ -266,4 +266,4 @@ Payments derive their return URL from the live request origin, so checkout retur
 
 ## License
 
-Private project — not currently licensed for redistribution.
+MIT — see [LICENSE](LICENSE). You may use, copy, modify, and distribute this code, including commercially, as long as the copyright and permission notice stay with it.
